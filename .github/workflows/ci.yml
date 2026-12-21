@@ -14,14 +14,14 @@ jobs:
     name: Syntax, Lint & Tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
       - name: Install minimal test dependencies
-        run: pip install --no-cache-dir icecream==2.1.4 pytest ruff
+        run: pip install --no-cache-dir icecream==2.3.1 pytest ruff
 
       - name: Python syntax check
         run: python -m py_compile config.py database_manager.py logic_controller.py mqtt_client.py parking_emulators.py parking_emulators_manual.py parking_gui.py
