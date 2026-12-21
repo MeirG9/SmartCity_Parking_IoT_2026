@@ -1,5 +1,7 @@
-# Virtual Environment
-.env/
+# Virtual Environment & Secrets
+.env
+.env.*
+!.env.example
 venv/
 env/
 .venv/
@@ -9,10 +11,21 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Database
+# Database (including SQLite WAL artifacts)
 *.db
+*.db-wal
+*.db-shm
 *.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
 
-# IDEs
+# Testing & linting
+.pytest_cache/
+.ruff_cache/
+coverage/
+
+# IDEs & OS
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
