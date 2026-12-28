@@ -1,4 +1,4 @@
 paho-mqtt==2.2.0
-PyQt5==5.15.11
+PyQt5==5.15.12
 pandas==3.1.2
 icecream==2.3.1
